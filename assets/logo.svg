@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 100"><path d="M5 48 65 5l64 43-9 10L65 20 16 57Z" fill="#d9a12b"/><path d="M18 55 65 23l50 34v28H18Z" fill="#09284d"/><path d="M51 85V59h27v26" fill="white"/><path d="M34 53h12v12H34zm49 0h12v12H83z" fill="white"/><text x="145" y="53" font-family="Arial" font-size="48" font-weight="bold" fill="#09284d">SRJC</text><text x="148" y="78" font-family="Arial" font-size="15" fill="#26384e">REAL ESTATE CONSULTANT</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 100">
+  <path d="M5 48 65 5l64 43-9 10L65 20 16 57Z" fill="#d9a12b"/>
+  <path d="M18 55 65 23l50 34v28H78V59H51v26H18ZM34 53v12h12V53Zm49 0v12h12V53Z" fill="#09284d" fill-rule="evenodd"/>
+  <text x="145" y="53" font-family="Arial" font-size="48" font-weight="bold" fill="#09284d">SRJC</text>
+  <text x="148" y="78" font-family="Arial" font-size="15" fill="#26384e">REAL ESTATE CONSULTANT</text>
+</svg>
